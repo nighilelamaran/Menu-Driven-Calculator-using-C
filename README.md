@@ -4,6 +4,7 @@ A simple, beginner-friendly calculator built in C using only Module 1 concepts (
 ![Output 2](Screenshot%202026-12-22%20222825.png)
 ![Output 3](Screenshot%202026-12-22%20222919.png)
 ![Output 4](Screenshot%202026-12-22%20222953.png)
+![Output 5](Screenshot%202026-12-22%20224830.png)
 
 ## Features
 - Addition (`+`) of two numbers
